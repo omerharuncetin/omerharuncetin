@@ -33,8 +33,3 @@ Hey, I'm Ömer 👋
 | **Backend & Web** | <img height="30" src="https://go-skill-icons.vercel.app/api/icons?i=nodejs,nextjs,tailwind,dotnet,postgres" /> |
 | **AI Assisted Development** | <img height="30" src="https://go-skill-icons.vercel.app/api/icons?i=claude" /> |
 | **Cloud & Security Focus** | <img height="24" src="https://img.shields.io/badge/Ceph_RBD-0F766E?style=flat-square" /> <img height="24" src="https://img.shields.io/badge/OpenStack-0F766E?style=flat-square" /> <img height="24" src="https://img.shields.io/badge/K8s_Operators-0F766E?style=flat-square" /> <img height="24" src="https://img.shields.io/badge/KEDA_%26_GitOps-0F766E?style=flat-square" /> <img height="24" src="https://img.shields.io/badge/Confidential_Computing_(SCONE)-0F766E?style=flat-square" /> |
-#### Stats
-<p>
-  <img height="150em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=omerharuncetin&show_icons=true&title_color=14b8a6&icon_color=38bdf8&text_color=cbd5e1&bg_color=091322&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats" />
-  <img height="150em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=omerharuncetin&layout=compact&langs_count=8&title_color=14b8a6&icon_color=38bdf8&text_color=cbd5e1&bg_color=091322&hide_border=true" alt="Top Languages" />
-</p>
