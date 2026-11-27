@@ -1,14 +1,15 @@
 <img alt="Cloud & Distributed Systems Control Plane" width="100%" src="cloud-banner.svg">
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=14B8A6&center=true&vCenter=true&width=680&height=45&lines=Cloud+%26+Platform+Engineering+at+scale;Kubernetes+control+planes+%26+distributed+systems" alt="Cloud & Platform Engineering at scale · Kubernetes control planes & distributed systems" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=14B8A6&center=true&vCenter=true&width=680&height=45&lines=Cloud+%26+Platform+Engineering;Distributed+systems+%26+cloud+development" alt="Cloud & Platform Engineering at scale · Distributed Systems & Cloud Development" />
 </p>
 Hey, I'm Ömer 👋
+<p>
 <p>
   <a href="https://www.linkedin.com/in/omerharuncetin/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:omerharuncetin@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="https://www.xing.com/profile/OemerHarun_Cetin/web_profiles">
+    <img src="https://img.shields.io/badge/XING-0F766E?style=for-the-badge&logo=XING&logoColor=white" alt="xing" />
   </a>
 </p>
 
@@ -19,11 +20,10 @@ Hey, I'm Ömer 👋
 #### Current Focus
 - **Cloud control planes & Kubernetes operators**: building a Go `controller-runtime` operator, an OpenStack-compatible API server, and a Ceph RBD stack ([openstack-ceph-operator](https://github.com/omerharuncetin/openstack-ceph-operator)) to understand how cloud providers work under the hood
 - **Platform automation & reliability**: daily Terraform, GitLab CI/CD, EKS hardening, KEDA autoscaling, and internal Go tooling feeding Prometheus and Grafana
-- **Sovereign cloud & distributed systems**: clean, observable, self-hostable infrastructure without magic black boxes
-- **Claude Code** is part of my daily workflow for both work and my thesis. The real skill is knowing the architecture, scoping the task cleanly, and catching what breaks in the diff
-- My Master's thesis at TU Dresden, on **confidential computing (SCONE)** implemented in **Rust** (remote attestation, policy governance, short-lived certificates), making cloud workloads trustable even when the host isn't
+- **Cloud & distributed systems**: clean, observable, self-hostable infrastructure without magic black boxes
+- My Master's thesis at TU Dresden, on **confidential computing (SCONE)** implemented in **Rust** (remote attestation, policy governance, short-lived certificates). Proving a service runs in an enclave with a certificate chain.
 #### Current Tools
-- Go, Kubernetes, Terraform, Docker, GitLab CI/CD, AWS, Helm, Prometheus, Grafana, OpenSearch, Rust, Python, TypeScript, Claude Code
+- Go, Kubernetes, Terraform, Docker, GitLab CI/CD, AWS, Helm, Prometheus, Grafana, OpenSearch, Rust, Python, TypeScript
 #### Tech stack
 | | |
 |---|---|
