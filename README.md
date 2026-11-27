@@ -1,8 +1,9 @@
+
 <img alt="Cloud & Distributed Systems Control Plane" width="100%" src="cloud-banner.svg">
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=14B8A6&center=true&vCenter=true&width=680&height=45&lines=Cloud+%26+Platform+Engineering;Distributed+systems+%26+cloud+development" alt="Cloud & Platform Engineering at scale · Distributed Systems & Cloud Development" />
 </p>
-Hey, I'm Ömer 👋
+ <h1>Hey, I'm Ömer 👋</h1>
 <p>
 <p>
   <a href="https://www.linkedin.com/in/omerharuncetin/">
@@ -11,6 +12,7 @@ Hey, I'm Ömer 👋
   <a href="https://www.xing.com/profile/OemerHarun_Cetin/web_profiles">
     <img src="https://img.shields.io/badge/XING-0F766E?style=for-the-badge&logo=XING&logoColor=white" alt="xing" />
   </a>
+    <img height="28" src="https://api.visitorbadge.io/api/VisitorHit?user=omerharuncetin&repo=github-visitors-badge&countColor=%237B1E7A" alt="Github visitors" />
 </p>
 
 - I work on Cloud and Platform Engineering, mostly the part after a service leaves Nomad, hits Kubernetes, and traffic spikes test whether the autoscaling actually holds
